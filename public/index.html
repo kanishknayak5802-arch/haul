@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haul — The Fitness App Made in India</title>
+    <meta name="description"
+        content="Haul connects every wearable on Android and iOS, syncing sleep, RHR, VO₂ Max and more into one beautiful dashboard. Proudly made in India." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..60,400;12..60,500;12..60,600;12..60,700;12..60,800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAV — floating pill -->
+    <nav id="navbar">
+        <div class="nav-pill">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <div class="logo-sq">H</div>
+                <span class="logo-word">haul</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#features" class="nl" id="nl-features">Features</a></li>
+                <li><a href="#insights" class="nl" id="nl-insights">Insights</a></li>
+                <li><a href="#wearables" class="nl" id="nl-wearables">Wearables</a></li>
+                <li><a href="#india" class="nl" id="nl-story">Our Story</a></li>
+            </ul>
+            <a href="#waitlist" class="nav-cta" id="nav-cta">Get Early Access</a>
+            <button class="burger" id="burger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile drawer -->
+    <div class="drawer" id="drawer">
+        <a href="#features" class="dr-link" id="dr-features">Features</a>
+        <a href="#insights" class="dr-link" id="dr-insights">Insights</a>
+        <a href="#wearables" class="dr-link" id="dr-wearables">Wearables</a>
+        <a href="#india" class="dr-link" id="dr-story">Our Story</a>
+        <a href="#waitlist" class="dr-link dr-cta" id="dr-cta">Get Early Access →</a>
+    </div>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="hero" class="hero">
+            <canvas id="hero-canvas"></canvas>
+
+            <div class="hero-body">
+                <div class="hero-text">
+                    <div class="hero-chip" id="hero-chip">🇮🇳 &nbsp;Proudly Made in India</div>
+                    <h1 class="hero-h1" id="hero-h1">
+                        Every Wearable.<br />
+                        <span class="hero-accent">One App.</span>
+                    </h1>
+                    <p class="hero-p" id="hero-p">
+                        Haul connects your <strong>Apple Watch, Garmin, Fitbit</strong> and 120+ more — syncing
+                        sleep, RHR, VO₂ Max and giving you AI insights tailored to Indian lifestyles.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#waitlist" class="btn-primary" id="hero-join">
+                            Join the Waitlist
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <a href="#features" class="btn-ghost" id="hero-explore">See features</a>
+                    </div>
+                    <div class="hero-trust">
+                        <div class="trust-item">
+                            <span class="trust-num" id="stat-users">12,847</span>
+                            <span class="trust-lab">Beta users</span>
+                        </div>
+                        <div class="trust-sep"></div>
+                        <div class="trust-item">
+                            <span class="trust-num" id="stat-devices">120+</span>
+                            <span class="trust-lab">Wearables</span>
+                        </div>
+                        <div class="trust-sep"></div>
+                        <div class="trust-item">
+                            <span class="trust-num" id="stat-syncs">4.2M+</span>
+                            <span class="trust-lab">Syncs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero phone mockup -->
+                <div class="hero-phone" id="hero-phone">
+                    <div class="phone-shell">
+                        <div class="phone-notch"></div>
+                        <div class="phone-content">
+                            <div class="app-header">
+                                <div>
+                                    <div class="app-greeting">Good morning 👋</div>
+                                    <div class="app-name">Karan</div>
+                                </div>
+                                <div class="app-avatar">K</div>
+                            </div>
+
+                            <div class="recovery-ring">
+                                <svg viewBox="0 0 120 120">
+                                    <circle cx="60" cy="60" r="48" fill="none" stroke="#eef0f5" stroke-width="9" />
+                                    <circle cx="60" cy="60" r="48" fill="none" stroke="url(#hg)" stroke-width="9"
+                                        stroke-dasharray="301.6" stroke-dashoffset="72" stroke-linecap="round"
+                                        transform="rotate(-90 60 60)" />
+                                    <defs>
+                                        <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#00c9a7" />
+                                            <stop offset="100%" stop-color="#4f8ef7" />
+                                        </linearGradient>
+                                    </defs>
+                                    <text x="60" y="55" text-anchor="middle" font-size="22" font-weight="700"
+                                        fill="#1a1d2e">76%</text>
+                                    <text x="60" y="70" text-anchor="middle" font-size="9"
+                                        fill="#8b91a8">Recovery</text>
+                                </svg>
+                            </div>
+
+                            <div class="app-metrics">
+                                <div class="app-metric">
+                                    <span class="am-icon" style="color:#ff6b6b">❤</span>
+                                    <span class="am-val">58</span>
+                                    <span class="am-key">RHR</span>
+                                </div>
+                                <div class="app-metric">
+                                    <span class="am-icon" style="color:#a855f7">💤</span>
+                                    <span class="am-val">82</span>
+                                    <span class="am-key">Sleep</span>
+                                </div>
+                                <div class="app-metric">
+                                    <span class="am-icon" style="color:#00c9a7">🫁</span>
+                                    <span class="am-val">48</span>
+                                    <span class="am-key">VO₂</span>
+                                </div>
+                            </div>
+
+                            <div class="app-insight">
+                                <span class="ai-spark">✦</span>
+                                <span class="ai-text">Great recovery! Push hard today.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating cards -->
+                    <div class="fcard fcard--a">
+                        <span class="fc-label">Sleep Score</span>
+                        <span class="fc-val">82 <small>/100</small></span>
+                        <div class="fc-pill good">Excellent</div>
+                    </div>
+                    <div class="fcard fcard--b">
+                        <span class="fc-label">VO₂ Max</span>
+                        <span class="fc-val">48.3</span>
+                        <div class="fc-pill good">Above avg</div>
+                    </div>
+                    <div class="fcard fcard--c">
+                        <span class="fc-label">❤ Resting HR</span>
+                        <span class="fc-val">58 <small>bpm</small></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section id="features" class="section bg-soft">
+            <canvas class="section-canvas" id="features-canvas"></canvas>
+            <div class="container">
+                <div class="sec-head reveal">
+                    <div class="sec-tag">Features</div>
+                    <h2 class="sec-h2">Everything your health deserves</h2>
+                    <p class="sec-sub">Built with Indian health data, Indian climates, and Indian lifestyles at the
+                        core.</p>
+                </div>
+                <div class="feat-grid" id="features-grid">
+                    <div class="feat-card skeleton"></div>
+                    <div class="feat-card skeleton"></div>
+                    <div class="feat-card skeleton"></div>
+                    <div class="feat-card skeleton"></div>
+                    <div class="feat-card skeleton"></div>
+                    <div class="feat-card skeleton"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INSIGHTS -->
+        <section id="insights" class="section bg-white">
+            <canvas class="section-canvas" id="insights-canvas"></canvas>
+            <div class="container">
+
+                <!-- Centered heading block -->
+                <div class="ins-header sec-head reveal">
+                    <div class="sec-tag">Deep Insights</div>
+                    <h2 class="sec-h2">Know what your body is telling you.</h2>
+                    <p class="sec-sub">From sleep stages to VO₂ Max — Haul reads the signals your body sends so you
+                        never have to guess again.</p>
+                </div>
+
+                <!-- Chart + 2×2 grid side by side -->
+                <div class="ins-body">
+
+                    <!-- Left: chart card -->
+                    <div class="ins-chart-col reveal">
+                        <div class="chart-card">
+                            <div class="chart-card-head">
+                                <span class="chart-title">14-day Overview</span>
+                                <div class="chart-tabs">
+                                    <button class="ctab active" data-tab="sleep" id="ctab-sleep">Sleep</button>
+                                    <button class="ctab" data-tab="rhr" id="ctab-rhr">RHR</button>
+                                    <button class="ctab" data-tab="vo2" id="ctab-vo2">VO₂</button>
+                                </div>
+                            </div>
+                            <canvas id="metrics-chart"></canvas>
+                            <div class="chart-footer">
+                                <div class="cf-item"><span class="cf-dot" style="background:#a855f7"></span>Sleep</div>
+                                <div class="cf-item"><span class="cf-dot" style="background:#ff6b6b"></span>RHR</div>
+                                <div class="cf-item"><span class="cf-dot" style="background:#00c9a7"></span>VO₂ Max
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: 2×2 insight card grid -->
+                    <div class="ins-grid-col">
+                        <div class="ins-tile reveal" id="ins-sleep">
+                            <div class="ins-tile-icon" style="background:rgba(168,85,247,.1);color:#a855f7">💤</div>
+                            <h3 class="ins-tile-title">Sleep Intelligence</h3>
+                            <p class="ins-tile-desc">Deep, REM, Light breakdown with Sleep Bank tracking and circadian
+                                coaching.</p>
+                        </div>
+                        <div class="ins-tile reveal" id="ins-rhr">
+                            <div class="ins-tile-icon" style="background:rgba(255,107,107,.1);color:#ff6b6b">❤</div>
+                            <h3 class="ins-tile-title">Resting Heart Rate</h3>
+                            <p class="ins-tile-desc">30-day trend analysis with ML anomaly detection before symptoms
+                                appear.</p>
+                        </div>
+                        <div class="ins-tile reveal" id="ins-vo2">
+                            <div class="ins-tile-icon" style="background:rgba(0,201,167,.1);color:#00c9a7">🫁</div>
+                            <h3 class="ins-tile-title">VO₂ Max</h3>
+                            <p class="ins-tile-desc">Cardiorespiratory fitness tracking with zone-based training plans.
+                            </p>
+                        </div>
+                        <div class="ins-tile reveal" id="ins-hrv">
+                            <div class="ins-tile-icon" style="background:rgba(245,158,11,.1);color:#f59e0b">⚡</div>
+                            <h3 class="ins-tile-title">Heart Rate Variability</h3>
+                            <p class="ins-tile-desc">Daily readiness score updated every morning so you train smart.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- WEARABLES -->
+        <section id="wearables" class="section bg-soft">
+            <canvas class="section-canvas" id="wearables-canvas"></canvas>
+            <div class="container">
+                <div class="sec-head reveal">
+                    <div class="sec-tag">Universal Sync</div>
+                    <h2 class="sec-h2">Works with every wearable you own.</h2>
+                    <p class="sec-sub">120+ devices supported. Your gadget, our platform.</p>
+                </div>
+                <div class="ticker-wrap">
+                    <div class="ticker-f ticker-f--l"></div>
+                    <div class="ticker-track" id="ticker-track"></div>
+                    <div class="ticker-f ticker-f--r"></div>
+                </div>
+                <div class="ticker-wrap" style="margin-top:12px">
+                    <div class="ticker-f ticker-f--l" style="background:linear-gradient(to right,#f5f7fb,transparent)">
+                    </div>
+                    <div class="ticker-track ticker-reverse" id="ticker-track-2"></div>
+                    <div class="ticker-f ticker-f--r" style="background:linear-gradient(to left,#f5f7fb,transparent)">
+                    </div>
+                </div>
+                <div class="ws-note reveal" style="text-align:center;margin-top:40px;color:#8b91a8;font-size:15px">
+                    Don't see yours? <a href="#waitlist" class="text-link" id="ws-request">Request it →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- INDIA -->
+        <section id="india" class="section bg-white">
+            <canvas class="section-canvas" id="india-canvas"></canvas>
+            <div class="container">
+                <div class="india-grid">
+                    <div class="india-text reveal">
+                        <div class="sec-tag">Our Story</div>
+                        <h2 class="sec-h2" style="text-align:left">Made in India.<br />Made for India.</h2>
+                        <p class="sec-sub" style="text-align:left;max-width:440px">
+                            Most fitness apps were built for the West — different climates, diets, genetics.
+                            We built Haul on Indian health data, priced for every Indian, not just the elite.
+                        </p>
+                        <p style="color:#8b91a8;font-size:15px;line-height:1.75;max-width:420px">
+                            A morning run in Chennai's humidity. A late-night session in Delhi's winter.
+                            Haul understands your world.
+                        </p>
+                        <div class="india-badges">
+                            <span class="ibadge">🏙️ Mumbai</span>
+                            <span class="ibadge">🌆 Delhi</span>
+                            <span class="ibadge">💻 Bengaluru</span>
+                            <span class="ibadge">🌊 Chennai</span>
+                            <span class="ibadge">🎭 Hyderabad</span>
+                            <span class="ibadge">⚓ Kolkata</span>
+                        </div>
+                        <div class="india-stats">
+                            <div class="istat">
+                                <span class="istat-n">1</span>
+                                <span class="istat-l">App for all wearables</span>
+                            </div>
+                            <div class="istat">
+                                <span class="istat-n">120+</span>
+                                <span class="istat-l">Supported devices</span>
+                            </div>
+                            <div class="istat">
+                                <span class="istat-n">2</span>
+                                <span class="istat-l">Platforms (Android + iOS)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="india-visual reveal">
+                        <div class="india-map-wrap">
+                            <img src="img/india-map.png" alt="India coverage map" class="india-map" />
+                            <canvas id="india-particles" class="india-particles-canvas"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SHOWCASE -->
+        <section class="section bg-soft showcase-section">
+            <canvas class="section-canvas" id="showcase-canvas"></canvas>
+            <div class="container">
+                <div class="showcase-wrap">
+                    <div class="showcase-text reveal">
+                        <div class="sec-tag">The App</div>
+                        <h2 class="sec-h2" style="text-align:left">Beautiful. Minimal.<br />Insightful.</h2>
+                        <p class="sec-sub" style="text-align:left;max-width:380px">
+                            One dashboard. All your health data. Every morning ready for you.
+                        </p>
+                        <div class="showcase-features">
+                            <div class="sf-item reveal"><span class="sf-check">✓</span> Available on Android &amp; iOS
+                            </div>
+                            <div class="sf-item reveal"><span class="sf-check">✓</span> No account needed to sync</div>
+                            <div class="sf-item reveal"><span class="sf-check">✓</span> End-to-end encrypted</div>
+                            <div class="sf-item reveal"><span class="sf-check">✓</span> DPDP compliant — data stays in
+                                India</div>
+                        </div>
+                        <div style="margin-top:36px;display:flex;gap:12px;flex-wrap:wrap">
+                            <a href="#waitlist" class="btn-primary" id="showcase-join">Get Early Access</a>
+                            <a href="#features" class="btn-ghost" id="showcase-features">Explore Features</a>
+                        </div>
+                    </div>
+                    <div class="showcase-img-wrap reveal">
+                        <img src="img/phone-hand.png" alt="Haul app on phone" class="showcase-img" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WAITLIST -->
+        <section id="waitlist" class="section bg-white">
+            <canvas class="section-canvas" id="waitlist-canvas"></canvas>
+            <div class="container">
+                <div class="wl-wrap reveal">
+                    <div class="wl-badge">🚀 Early Access</div>
+                    <h2 class="sec-h2">Be among the first.<br />Start your Haul.</h2>
+                    <p class="sec-sub">Join the waitlist and get exclusive early access on launch day. No spam — ever.
+                    </p>
+
+                    <form class="wl-form" id="waitlist-form" novalidate>
+                        <div class="wl-row">
+                            <div class="wl-field">
+                                <label for="wl-name">Your Name</label>
+                                <input type="text" id="wl-name" name="name" placeholder="Rahul Sharma"
+                                    autocomplete="name" />
+                            </div>
+                            <div class="wl-field">
+                                <label for="wl-email">Email Address <span class="req">*</span></label>
+                                <input type="email" id="wl-email" name="email" placeholder="rahul@example.com" required
+                                    autocomplete="email" />
+                            </div>
+                        </div>
+                        <div class="wl-field">
+                            <label>Preferred Platform</label>
+                            <div class="platform-row">
+                                <button type="button" class="plat" id="plat-android" data-p="Android">
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                        <path
+                                            d="M17.523 15.341a1 1 0 01-1.414 1.414L14.5 15.146a6.48 6.48 0 01-3 .735 6.48 6.48 0 01-3-.735l-1.609 1.609A1 1 0 015.477 15.34l1.396-1.395A6.5 6.5 0 015 9h14a6.5 6.5 0 01-1.873 4.946l1.396 1.395zM9 6.5a.5.5 0 100-1 .5.5 0 000 1zm6 0a.5.5 0 100-1 .5.5 0 000 1zM8.5 3.5L7 2M15.5 3.5L17 2" />
+                                    </svg>
+                                    Android
+                                </button>
+                                <button type="button" class="plat active" id="plat-ios" data-p="iOS">
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                        <path
+                                            d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                                    </svg>
+                                    iOS
+                                </button>
+                                <button type="button" class="plat" id="plat-both" data-p="Both">Both</button>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full" id="wl-submit">
+                            <span id="submit-label">Join the Waitlist 🚀</span>
+                            <span id="submit-spin" style="display:none">
+                                <svg class="spin" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2.5">
+                                    <path
+                                        d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                                </svg>
+                            </span>
+                        </button>
+                        <div id="form-error" class="form-msg form-err" style="display:none"></div>
+                    </form>
+
+                    <div class="wl-success" id="wl-success" style="display:none">
+                        <div class="success-anim">🎉</div>
+                        <h3 id="success-msg">You're on the list!</h3>
+                        <p id="success-pos" class="success-sub"></p>
+                        <a href="#features" class="btn-ghost" style="margin-top:20px" id="success-explore">Explore
+                            Features →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="logo-sq">H</div>
+                <span class="logo-word">haul</span>
+                <span class="footer-tagline">Fitness for every Indian 🇮🇳</span>
+            </div>
+            <nav class="footer-nav">
+                <a href="#features" id="ft-features">Features</a>
+                <a href="#insights" id="ft-insights">Insights</a>
+                <a href="#wearables" id="ft-wearables">Wearables</a>
+                <a href="#india" id="ft-story">Our Story</a>
+                <a href="#waitlist" id="ft-waitlist">Waitlist</a>
+            </nav>
+            <p class="footer-copy">© 2026 Haul Technologies Pvt. Ltd. · Made with ❤️ in India</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

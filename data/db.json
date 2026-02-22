@@ -1,0 +1,51 @@
+{
+  "waitlist": [
+    {
+      "id": 1,
+      "name": "Priya Nair",
+      "email": "priya@haul.app",
+      "platform": "Android",
+      "joinedAt": "2026-02-21T22:41:30.925Z"
+    },
+    {
+      "id": 2,
+      "name": "kanishk",
+      "email": "kansihk@haul.com",
+      "platform": "iOS",
+      "joinedAt": "2026-02-21T22:43:37.868Z"
+    },
+    {
+      "id": 3,
+      "name": "sarthak",
+      "email": "kanishk5802@gmail.com",
+      "platform": "iOS",
+      "joinedAt": "2026-02-21T23:09:55.442Z"
+    },
+    {
+      "id": 4,
+      "name": "sarthak",
+      "email": "kansihk1@haul.com",
+      "platform": "Both",
+      "joinedAt": "2026-02-21T23:29:27.497Z"
+    },
+    {
+      "id": 5,
+      "name": "Rizul",
+      "email": "test2@haul.app",
+      "platform": "iOS",
+      "joinedAt": "2026-02-22T11:13:07.408Z"
+    },
+    {
+      "id": 6,
+      "name": "kartikey",
+      "email": "tes2t@haul.app",
+      "platform": "iOS",
+      "joinedAt": "2026-02-22T12:53:57.167Z"
+    }
+  ],
+  "stats": {
+    "users": 12853,
+    "wearables": 120,
+    "dataSyncs": 4200000
+  }
+}
